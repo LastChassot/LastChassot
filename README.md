@@ -4,5 +4,12 @@
 </div>  
   
 <h2 align=center>Hi! I’m July Chassot 🙂</h2>
-  
+
+<div>
+  <a href="https://github.com/LastChassot">
+    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LastChassot&theme=solarized_dark"/>
+    <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=LastChassot&theme=solarized_dark"/>
+  </a>
+</div>
+
 .
